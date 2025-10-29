@@ -1,0 +1,23 @@
+{
+  "name": "typescript-demo",
+  "version": "1.0.0",
+  "description": "Цей репозиторій створено для демонстрації базової конфігурації TypeScript-проєкту.\r Містить приклад використання типів `string`, `number` та `boolean`.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Losha212/typescript-demo.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Losha212/typescript-demo/issues"
+  },
+  "homepage": "https://github.com/Losha212/typescript-demo#readme",
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
